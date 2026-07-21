@@ -20,10 +20,6 @@ export function Impact() {
         <div className="mt-12">
           <StatRow stats={impactStats} />
         </div>
-
-        <RevealOnScroll className="mt-12 border-t border-ink/10 pt-8">
-          <p className="text-sm text-ink/45">{impactCopy.referenceLine}</p>
-        </RevealOnScroll>
       </Container>
     </section>
   );
