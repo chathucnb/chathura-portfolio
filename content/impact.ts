@@ -5,7 +5,6 @@ export const impactCopy = {
   eyebrowLabel: "IMPACT",
   heading: "MEASURABLE OUTCOMES.",
   subheading: "Numbers pulled directly from shipped work, not vanity metrics.",
-  referenceLine: "Professional reference available on request — Nuwan Dehigaspitiya, Chief Executive Officer, BooleanLabs.",
 };
 
 export const impactStats: Stat[] = [
