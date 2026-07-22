@@ -1,7 +1,7 @@
 import type { EngagementModel } from "@/lib/types";
 
 export const engagementCopy = {
-  eyebrowIndex: "08",
+  eyebrowIndex: "09",
   eyebrowLabel: "ENGAGEMENT",
   heading: "WAYS TO WORK TOGETHER.",
   subheading: "From a single product flow to owning a design system at scale.",

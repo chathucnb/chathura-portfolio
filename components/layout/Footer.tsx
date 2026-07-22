@@ -54,6 +54,8 @@ export function Footer() {
               <a
                 key={social.label}
                 href={social.href}
+                target="_blank"
+                rel="noopener noreferrer"
                 className="text-sm text-paper/70 transition-colors hover:text-paper"
               >
                 {social.label}

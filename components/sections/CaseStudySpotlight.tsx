@@ -9,7 +9,7 @@ export function CaseStudySpotlight() {
     <section className="bg-ink py-20 text-paper md:py-28">
       <Container>
         <RevealOnScroll>
-          <SectionEyebrow index={caseStudyMeta.eyebrowIndex} label={caseStudyMeta.eyebrowLabel} />
+          <SectionEyebrow index={caseStudyMeta.eyebrowIndex} label={caseStudyMeta.eyebrowLabel} light />
         </RevealOnScroll>
 
         <RevealOnScroll delay={0.1}>
