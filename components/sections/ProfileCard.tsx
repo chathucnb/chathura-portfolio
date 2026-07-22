@@ -21,7 +21,7 @@ export function ProfileCard() {
 
       <div className="relative aspect-[4/5]">
         <Image
-          src="/images/cta-portrait.png"
+          src="/images/mission-card-portrait.jpg"
           alt={site.fullName}
           fill
           sizes="280px"
