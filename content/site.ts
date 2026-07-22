@@ -5,6 +5,7 @@ export const site = {
   brandSuffix: ".",
   fullName: "Chathura Bandara",
   role: "Senior Product Designer & UX Architect",
+  shortRole: "Product Designer & UX Architect",
   roleLong: "Senior Product Designer & UX Architect · Design Systems at Scale",
   location: "Dubai, UAE",
   tagline: "I architect systems, not just screens.",
