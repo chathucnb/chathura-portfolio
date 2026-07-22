@@ -16,7 +16,7 @@ export const metadata: Metadata = {
 export default function WorkPage() {
   return (
     <>
-      <section className="pt-16 pb-12 md:pt-20 md:pb-16">
+      <section className="pb-12 md:pb-16">
         <Container>
           <RevealOnScroll>
             <SectionEyebrow label="PROJECT HIGHLIGHTS" />
