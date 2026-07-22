@@ -3,13 +3,18 @@ import { Container } from "@/components/ui/Container";
 import { SectionEyebrow } from "@/components/ui/SectionEyebrow";
 import { AnimatedCounter } from "@/components/ui/AnimatedCounter";
 import { RevealOnScroll } from "@/components/ui/RevealOnScroll";
+import { ProfileCard } from "@/components/sections/ProfileCard";
 
 export function Mission() {
   return (
     <section id="mission" className="border-t border-ink/10 py-20 md:py-28">
       <Container>
-        <div className="flex flex-col justify-between gap-10 md:flex-row md:items-start">
-          <RevealOnScroll className="flex flex-col gap-6 md:w-1/2">
+        <div className="grid grid-cols-1 gap-10 md:grid-cols-[280px_1fr] md:items-start">
+          <RevealOnScroll className="flex justify-center md:justify-start">
+            <ProfileCard />
+          </RevealOnScroll>
+
+          <RevealOnScroll delay={0.05} className="flex flex-col gap-6">
             <div className="flex items-center justify-between">
               <SectionEyebrow index={missionCopy.eyebrowIndex} label={missionCopy.eyebrowLabel} />
               <span className="text-eyebrow text-ink/40 uppercase">{missionCopy.meta}</span>
@@ -18,21 +23,21 @@ export function Mission() {
               {missionCopy.bio}
             </p>
           </RevealOnScroll>
-
-          <dl className="grid grid-cols-2 gap-x-8 gap-y-10 md:w-1/2 md:grid-cols-2">
-            {missionStats.map((stat, i) => (
-              <RevealOnScroll key={stat.label} delay={i * 0.08}>
-                <dt className="text-eyebrow font-semibold tracking-[0.12em] text-ink/40 uppercase">
-                  {stat.index} {stat.label}
-                </dt>
-                <dd className="font-display mt-2 text-4xl font-medium text-ink md:text-5xl">
-                  <AnimatedCounter value={stat.value} suffix={stat.suffix} />
-                </dd>
-                <p className="mt-2 max-w-[26ch] text-sm text-ink/50">{stat.description}</p>
-              </RevealOnScroll>
-            ))}
-          </dl>
         </div>
+
+        <dl className="mt-16 grid grid-cols-2 gap-x-8 gap-y-10 border-t border-ink/10 pt-12 md:grid-cols-4">
+          {missionStats.map((stat, i) => (
+            <RevealOnScroll key={stat.label} delay={i * 0.08}>
+              <dt className="text-eyebrow font-semibold tracking-[0.12em] text-ink/40 uppercase">
+                {stat.index} {stat.label}
+              </dt>
+              <dd className="font-display mt-2 text-4xl font-medium text-ink md:text-5xl">
+                <AnimatedCounter value={stat.value} suffix={stat.suffix} />
+              </dd>
+              <p className="mt-2 max-w-[26ch] text-sm text-ink/50">{stat.description}</p>
+            </RevealOnScroll>
+          ))}
+        </dl>
       </Container>
     </section>
   );
