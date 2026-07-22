@@ -16,7 +16,7 @@ const iconMap: Record<string, IconType> = {
 
 export function ProfileCard() {
   return (
-    <div className="w-full max-w-[280px] overflow-hidden rounded-2xl border border-ink/10">
+    <div className="w-full max-w-[364px] overflow-hidden rounded-2xl border border-ink/10">
       <div className="h-[3px] bg-accent" />
 
       <div className="relative aspect-[4/5]">
@@ -24,7 +24,7 @@ export function ProfileCard() {
           src="/images/mission-card-portrait.jpg"
           alt={site.fullName}
           fill
-          sizes="280px"
+          sizes="364px"
           className="object-cover object-top"
         />
 

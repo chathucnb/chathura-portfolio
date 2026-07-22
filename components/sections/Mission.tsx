@@ -10,7 +10,7 @@ export function Mission() {
   return (
     <section id="mission" className="border-t border-ink/10 py-20 md:py-28">
       <Container>
-        <div className="grid grid-cols-1 gap-10 md:grid-cols-[280px_1fr] md:items-start">
+        <div className="grid grid-cols-1 gap-10 md:grid-cols-[364px_1fr] md:items-start">
           <div className="flex justify-center md:sticky md:top-28 md:justify-start">
             <ProfileCard />
           </div>
