@@ -48,7 +48,7 @@ export default async function ProjectDetailPage({
 
   return (
     <>
-      <section className="pt-12 pb-16 md:pt-16 md:pb-20">
+      <section className="pb-16 md:pb-20">
         <Container>
           <RevealOnScroll>
             <Link
