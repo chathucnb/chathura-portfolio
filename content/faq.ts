@@ -1,7 +1,7 @@
 import type { FaqItem } from "@/lib/types";
 
 export const faqCopy = {
-  eyebrowIndex: "09",
+  eyebrowIndex: "10",
   eyebrowLabel: "FAQ",
   heading: "QUICK ANSWERS.",
   subheading: "Everything worth knowing before we talk.",

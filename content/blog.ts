@@ -1,7 +1,7 @@
 import type { BlogPost } from "@/lib/types";
 
 export const blogCopy = {
-  eyebrowIndex: "10",
+  eyebrowIndex: "11",
   eyebrowLabel: "BLOG",
   heading: "DESIGN NOTES.",
   subheading: "I share ideas, lessons, and practical insights from my work.",

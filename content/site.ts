@@ -16,7 +16,7 @@ export const site = {
   availability: "OPEN TO WORK",
   headerCta: "LET'S CONNECT",
   resumeHref: "/resume/Chathura-Bandara-Resume.pdf",
-  socials: [{ label: "LinkedIn", href: "#" }],
+  socials: [{ label: "LinkedIn", href: "https://www.linkedin.com/in/chathura-bandara-ba6369159/" }],
   timezone: "Asia/Dubai",
 } as const;
 
@@ -25,6 +25,7 @@ export const navLinks: NavLink[] = [
   { label: "Work", href: "/work" },
   { label: "Services", href: "/#services" },
   { label: "Process", href: "/#process" },
+  { label: "Connect", href: "/#connect" },
   { label: "Engagement", href: "/#engagement" },
   { label: "FAQ", href: "/#faq" },
 ];
