@@ -13,7 +13,6 @@ export const site = {
     "8+ years designing FinTech, enterprise, and regulated platforms — from discovery to engineering-ready hand-off.",
   email: "chathucnb@gmail.com",
   phone: "+971 55 209 8807",
-  copyright: "©2021–2026",
   availability: "OPEN TO WORK",
   headerCta: "LET'S CONNECT",
   resumeHref: "/resume/Chathura-Bandara-Resume.pdf",

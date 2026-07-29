@@ -17,9 +17,8 @@ export function Mission() {
 
           <div className="flex flex-col gap-16">
             <div>
-              <RevealOnScroll className="flex items-center justify-between">
+              <RevealOnScroll>
                 <SectionEyebrow index={missionCopy.eyebrowIndex} label={missionCopy.eyebrowLabel} />
-                <span className="text-eyebrow text-ink/40 uppercase">{missionCopy.meta}</span>
               </RevealOnScroll>
 
               <ScrollRevealText

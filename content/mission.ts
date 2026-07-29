@@ -3,7 +3,6 @@ import type { Stat } from "@/lib/types";
 export const missionCopy = {
   eyebrowIndex: "01",
   eyebrowLabel: "MY MISSION",
-  meta: "©2021-2026",
   bio: "I'm Chathura, a Senior Product Designer and UX Architect with 8+ years designing end-to-end digital experiences across Web, Desktop, and Native Mobile — including direct FinTech and banking-adjacent work in treasury, transaction management, and secure mobile banking. A background in software engineering means my hand-off is precise rather than aspirational: wireframes ship with the annotation and API context engineers actually need.",
 };
 
