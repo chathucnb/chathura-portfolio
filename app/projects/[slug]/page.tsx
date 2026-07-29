@@ -133,17 +133,28 @@ export default async function ProjectDetailPage({
 
       <section className="pb-16 md:pb-24">
         <Container>
-          <div className="grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
-            {project.gallery.map((image, i) => (
-              <RevealOnScroll key={i} delay={i * 0.08}>
-                <PlaceholderImage
-                  src={image}
-                  alt={`${project.client} gallery image ${i + 1}`}
-                  label={`${project.client} — GALLERY IMAGE PLACEHOLDER`}
-                  aspect="aspect-[4/5]"
-                />
-              </RevealOnScroll>
-            ))}
+          <div className="flex flex-col gap-6 md:gap-8">
+            {project.gallery.map((image, i) =>
+              image ? (
+                <RevealOnScroll key={i} delay={Math.min(i * 0.06, 0.3)}>
+                  {/* eslint-disable-next-line @next/next/no-img-element */}
+                  <img
+                    src={image}
+                    alt={`${project.client} gallery image ${i + 1}`}
+                    className="w-full rounded-2xl"
+                  />
+                </RevealOnScroll>
+              ) : (
+                <RevealOnScroll key={i} delay={Math.min(i * 0.06, 0.3)}>
+                  <PlaceholderImage
+                    src={image}
+                    alt={`${project.client} gallery image ${i + 1}`}
+                    label={`${project.client} — GALLERY IMAGE PLACEHOLDER`}
+                    aspect="aspect-[4/5]"
+                  />
+                </RevealOnScroll>
+              ),
+            )}
           </div>
         </Container>
       </section>
