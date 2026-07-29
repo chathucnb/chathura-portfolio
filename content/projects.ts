@@ -70,8 +70,8 @@ export const projects: Project[] = [
     year: "2023",
     description:
       "An AI remote property inspection platform — redesigning the inspector's mobile capture flow to catch bad photos before they ever reached the computer-vision model.",
-    thumbnail: "",
-    heroImage: "",
+    thumbnail: "/images/projects/inspective/Frame 52919.png",
+    heroImage: "/images/projects/inspective/Frame 52919.png",
     services: ["Mobile Capture Flow Design", "CV Engineering Collaboration", "Field-Style Testing"],
     metrics: [
       { value: "25%", label: "FASTER INSPECTIONS" },
@@ -84,7 +84,14 @@ export const projects: Project[] = [
       "I personally redesigned the inspector's step-by-step capture flow end-to-end — mapping every screen from job arrival through final submission — and sat with the CV engineering team to see exactly where bad input broke their model. I made the call to insert real-time image-quality validation before defect detection ever ran, designed the in-the-moment capture guidance (framing, lighting, distance cues) shown to inspectors on-device, and validated it through field-style testing, iterating the flow twice based on where inspectors got stuck.",
     outcome:
       "Inspection time dropped 25% and follow-up inspections fell 40% — directly attributable to the redesigned capture flow catching bad photos before they reached the model. The MVP shipped two weeks ahead of schedule.",
-    gallery: ["", "", ""],
+    gallery: [
+      "/images/projects/inspective/Frame 52922.png",
+      "/images/projects/inspective/Frame 52923.png",
+      "/images/projects/inspective/Frame 52924.png",
+      "/images/projects/inspective/Frame 52926.png",
+      "/images/projects/inspective/Frame 52927.png",
+      "/images/projects/inspective/Frame 52928.png",
+    ],
   },
   {
     slug: "griffin365",
