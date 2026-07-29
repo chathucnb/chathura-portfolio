@@ -137,6 +137,58 @@ export const projects: Project[] = [
       "Lifted sample-request conversions 20%, data accuracy 30%, and cut order processing time 15%.",
     gallery: ["", "", ""],
   },
+  {
+    slug: "spider",
+    index: "05",
+    client: "SPIDER",
+    company: "Boolean Labs",
+    industry: "SaaS · CRM & Marketing Automation",
+    role: "Product & Systems Design (Solo)",
+    year: "2026",
+    description:
+      "A multi-tenant CRM and marketing automation platform for South Asian SMBs, unifying WhatsApp, email, and SMS into one shared contact timeline instead of five disconnected tools.",
+    thumbnail: "/images/projects/spider/Sipder 01.jpg",
+    heroImage: "/images/projects/spider/Sipder 01.jpg",
+    services: [
+      "End-to-End Product & Systems Design",
+      "Competitive & Market Audit",
+      "Accessible Component System (WCAG 2.1 AA)",
+    ],
+    metrics: [
+      { value: "334", label: "FEATURES SHIPPED ACROSS 7 NAV DESTINATIONS" },
+      { value: "14 WKS", label: "FROM KICKOFF TO V1.0, SOLO" },
+      { value: "6 → 1", label: "CHANNELS UNIFIED INTO ONE CONTACT TIMELINE" },
+    ],
+    problem:
+      "Small businesses across Sri Lanka and South Asia already run customer relationships on WhatsApp — but their CRM doesn't know it exists. A lead messages on WhatsApp, gets a quote by email, and pays through a link sent over SMS, with no system connecting the three. Switching between the six disconnected tools in a typical SMB stack cost an estimated 40+ minutes a day in context-switching, and every handoff between tools was a place a lead went cold.",
+    approach:
+      "I ran a competitive audit against HubSpot, ActiveCampaign, Brevo, Klaviyo, and GoHighLevel and found none treated WhatsApp as a first-class channel — each asked a non-technical SMB owner to think like a marketing-ops engineer before sending their first message. Working solo across product and systems design, I mapped the master user flow from splash screen through the four surfaces a workspace actually lives in — conversations, campaigns, deals, and automation — and logged all 28 major design decisions with the alternative rejected and what would change my mind. I made WhatsApp the priority channel end-to-end, unified the inbox around one contact regardless of channel, and set eight enforced design rules — recipe-first creation, auto-save everywhere, warn-don't-block compliance checks, two-clicks-to-anything navigation — each backed by a real component rather than a slide. Every screen shipped WCAG 2.1 AA by construction, with contrast checked at the token level before it reached a component.",
+    outcome:
+      "Shipped v1.0 in 14 weeks solo — 334 features across 7 nav destinations that never feel like 334, unified into one CRM where a WhatsApp reply, an email open, and an SMS click all write to the same contact timeline.",
+    gallery: [
+      "/images/projects/spider/Sipder 01.jpg",
+      "/images/projects/spider/Sipder 011111.jpg",
+      "/images/projects/spider/Sipder 01222.jpg",
+      "/images/projects/spider/Sipder 02.jpg",
+      "/images/projects/spider/Sipder 03-1.jpg",
+      "/images/projects/spider/Sipder 03.jpg",
+      "/images/projects/spider/Sipder 04.jpg",
+      "/images/projects/spider/Sipder 05.jpg",
+      "/images/projects/spider/Sipder 06.jpg",
+      "/images/projects/spider/Sipder 07.jpg",
+      "/images/projects/spider/Sipder 08.jpg",
+      "/images/projects/spider/spider09.jpg",
+      "/images/projects/spider/Sipder 10.jpg",
+      "/images/projects/spider/Sipder 11.jpg",
+      "/images/projects/spider/Sipder 12.jpg",
+      "/images/projects/spider/Sipder 13.jpg",
+      "/images/projects/spider/Sipder 14.jpg",
+      "/images/projects/spider/Sipder 15.jpg",
+      "/images/projects/spider/Sipder 16.jpg",
+      "/images/projects/spider/Sipder 17.jpg",
+      "/images/projects/spider/Screenshot 2026-07-24 114450.png",
+    ],
+  },
 ];
 
 export function getProjectBySlug(slug: string) {
