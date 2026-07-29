@@ -38,4 +38,9 @@ export const connectLinks: ConnectLink[] = [
     description: "Freelance & contract design work",
     href: "https://www.fiverr.com/chathuzhub",
   },
+  {
+    label: "WhatsApp",
+    description: "Message me directly for a quick chat",
+    href: "https://wa.me/971552098807",
+  },
 ];

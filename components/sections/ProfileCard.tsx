@@ -1,7 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import type { IconType } from "react-icons";
-import { FaBehance, FaDribbble, FaInstagram, FaLinkedin } from "react-icons/fa";
+import { FaBehance, FaDribbble, FaInstagram, FaLinkedin, FaWhatsapp } from "react-icons/fa";
 import { SiFiverr } from "react-icons/si";
 import { site } from "@/content/site";
 import { connectLinks } from "@/content/connect";
@@ -12,6 +12,7 @@ const iconMap: Record<string, IconType> = {
   Dribbble: FaDribbble,
   Instagram: FaInstagram,
   Fiverr: SiFiverr,
+  WhatsApp: FaWhatsapp,
 };
 
 export function ProfileCard() {
